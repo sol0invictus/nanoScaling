@@ -22,3 +22,4 @@ experiments/rq1_spectral_geometry/analysis/
 out-125*/
 *.log
 *.json
+!experiments/sequence_scaling/configs/plan.json

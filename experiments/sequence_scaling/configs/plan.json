@@ -1,0 +1,1028 @@
+[
+ {
+  "panel": "125m_10tpp",
+  "run": "s1024_b512",
+  "config": "configs/125m_10tpp/s1024_b512.yaml",
+  "scale": "125m",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   400,
+   800,
+   1200,
+   1600,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp",
+  "run": "s2048_b256",
+  "config": "configs/125m_10tpp/s2048_b256.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   400,
+   800,
+   1200,
+   1600,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp",
+  "run": "s4096_b128",
+  "config": "configs/125m_10tpp/s4096_b128.yaml",
+  "scale": "125m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   400,
+   800,
+   1200,
+   1600,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp",
+  "run": "s8192_b64",
+  "config": "configs/125m_10tpp/s8192_b64.yaml",
+  "scale": "125m",
+  "S_train": 8192,
+  "B_train": 64,
+  "measure_steps": [
+   400,
+   800,
+   1200,
+   1600,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp",
+  "run": "s2048_b64",
+  "config": "configs/125m_10tpp/s2048_b64.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 64,
+  "measure_steps": [
+   1600,
+   3200,
+   4800,
+   6400,
+   8000
+  ]
+ },
+ {
+  "panel": "125m_10tpp",
+  "run": "s2048_b128",
+  "config": "configs/125m_10tpp/s2048_b128.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 128,
+  "measure_steps": [
+   800,
+   1600,
+   2400,
+   3200,
+   4000
+  ]
+ },
+ {
+  "panel": "125m_10tpp",
+  "run": "s2048_b512",
+  "config": "configs/125m_10tpp/s2048_b512.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 512,
+  "measure_steps": [
+   200,
+   400,
+   600,
+   800,
+   1000
+  ]
+ },
+ {
+  "panel": "125m_10tpp",
+  "run": "s1024_b256",
+  "config": "configs/125m_10tpp/s1024_b256.yaml",
+  "scale": "125m",
+  "S_train": 1024,
+  "B_train": 256,
+  "measure_steps": [
+   800,
+   1600,
+   2400,
+   3200,
+   4000
+  ]
+ },
+ {
+  "panel": "125m_10tpp",
+  "run": "s4096_b256",
+  "config": "configs/125m_10tpp/s4096_b256.yaml",
+  "scale": "125m",
+  "S_train": 4096,
+  "B_train": 256,
+  "measure_steps": [
+   200,
+   400,
+   600,
+   800,
+   1000
+  ]
+ },
+ {
+  "panel": "125m_10tpp",
+  "run": "s8192_b256",
+  "config": "configs/125m_10tpp/s8192_b256.yaml",
+  "scale": "125m",
+  "S_train": 8192,
+  "B_train": 256,
+  "measure_steps": [
+   100,
+   200,
+   300,
+   400,
+   500
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop128",
+  "run": "s2048_b256",
+  "config": "configs/125m_10tpp_chop128/s2048_b256.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop128",
+  "run": "s4096_b128",
+  "config": "configs/125m_10tpp_chop128/s4096_b128.yaml",
+  "scale": "125m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop256",
+  "run": "s1024_b512",
+  "config": "configs/125m_10tpp_chop256/s1024_b512.yaml",
+  "scale": "125m",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop256",
+  "run": "s2048_b256",
+  "config": "configs/125m_10tpp_chop256/s2048_b256.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop256",
+  "run": "s4096_b128",
+  "config": "configs/125m_10tpp_chop256/s4096_b128.yaml",
+  "scale": "125m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop512",
+  "run": "s1024_b512",
+  "config": "configs/125m_10tpp_chop512/s1024_b512.yaml",
+  "scale": "125m",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop512",
+  "run": "s2048_b256",
+  "config": "configs/125m_10tpp_chop512/s2048_b256.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop512",
+  "run": "s4096_b128",
+  "config": "configs/125m_10tpp_chop512/s4096_b128.yaml",
+  "scale": "125m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop512",
+  "run": "s8192_b64",
+  "config": "configs/125m_10tpp_chop512/s8192_b64.yaml",
+  "scale": "125m",
+  "S_train": 8192,
+  "B_train": 64,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop1024",
+  "run": "s1024_b512",
+  "config": "configs/125m_10tpp_chop1024/s1024_b512.yaml",
+  "scale": "125m",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop1024",
+  "run": "s2048_b256",
+  "config": "configs/125m_10tpp_chop1024/s2048_b256.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop1024",
+  "run": "s4096_b128",
+  "config": "configs/125m_10tpp_chop1024/s4096_b128.yaml",
+  "scale": "125m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop1024",
+  "run": "s8192_b64",
+  "config": "configs/125m_10tpp_chop1024/s8192_b64.yaml",
+  "scale": "125m",
+  "S_train": 8192,
+  "B_train": 64,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop2048",
+  "run": "s2048_b256",
+  "config": "configs/125m_10tpp_chop2048/s2048_b256.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_chop2048",
+  "run": "s4096_b128",
+  "config": "configs/125m_10tpp_chop2048/s4096_b128.yaml",
+  "scale": "125m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_longdoc",
+  "run": "s2048_b256",
+  "config": "configs/125m_10tpp_longdoc/s2048_b256.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_longdoc",
+  "run": "s4096_b128",
+  "config": "configs/125m_10tpp_longdoc/s4096_b128.yaml",
+  "scale": "125m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_10tpp_longdoc",
+  "run": "s8192_b64",
+  "config": "configs/125m_10tpp_longdoc/s8192_b64.yaml",
+  "scale": "125m",
+  "S_train": 8192,
+  "B_train": 64,
+  "measure_steps": [
+   1200,
+   2000
+  ]
+ },
+ {
+  "panel": "125m_40tpp",
+  "run": "s1024_b512",
+  "config": "configs/125m_40tpp/s1024_b512.yaml",
+  "scale": "125m",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   1000,
+   2000,
+   3000,
+   4000,
+   5000,
+   6000,
+   7000,
+   8000,
+   9000
+  ]
+ },
+ {
+  "panel": "125m_40tpp",
+  "run": "s2048_b256",
+  "config": "configs/125m_40tpp/s2048_b256.yaml",
+  "scale": "125m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   1000,
+   2000,
+   3000,
+   4000,
+   5000,
+   6000,
+   7000,
+   8000,
+   9000
+  ]
+ },
+ {
+  "panel": "125m_40tpp",
+  "run": "s4096_b128",
+  "config": "configs/125m_40tpp/s4096_b128.yaml",
+  "scale": "125m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   1000,
+   2000,
+   3000,
+   4000,
+   5000,
+   6000,
+   7000,
+   8000,
+   9000
+  ]
+ },
+ {
+  "panel": "125m_40tpp",
+  "run": "s8192_b64",
+  "config": "configs/125m_40tpp/s8192_b64.yaml",
+  "scale": "125m",
+  "S_train": 8192,
+  "B_train": 64,
+  "measure_steps": [
+   1000,
+   2000,
+   3000,
+   4000,
+   5000,
+   6000,
+   7000,
+   8000,
+   9000
+  ]
+ },
+ {
+  "panel": "350m_20tpp",
+  "run": "s1024_b512",
+  "config": "configs/350m_20tpp/s1024_b512.yaml",
+  "scale": "350m",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   4000,
+   7000,
+   11000
+  ]
+ },
+ {
+  "panel": "350m_20tpp",
+  "run": "s2048_b256",
+  "config": "configs/350m_20tpp/s2048_b256.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   4000,
+   7000,
+   11000
+  ]
+ },
+ {
+  "panel": "350m_20tpp",
+  "run": "s4096_b128",
+  "config": "configs/350m_20tpp/s4096_b128.yaml",
+  "scale": "350m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   4000,
+   7000,
+   11000
+  ]
+ },
+ {
+  "panel": "350m_20tpp_seeds",
+  "run": "s2048_b256_seed1338",
+  "config": "configs/350m_20tpp_seeds/s2048_b256_seed1338.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   11000,
+   13000
+  ]
+ },
+ {
+  "panel": "350m_20tpp_seeds",
+  "run": "s2048_b256_seed1339",
+  "config": "configs/350m_20tpp_seeds/s2048_b256_seed1339.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   11000,
+   13000
+  ]
+ },
+ {
+  "panel": "350m_20tpp_chop1024",
+  "run": "s2048_b256",
+  "config": "configs/350m_20tpp_chop1024/s2048_b256.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   11000,
+   13000
+  ]
+ },
+ {
+  "panel": "350m_20tpp_chop1024",
+  "run": "s2048_b256_seed1338",
+  "config": "configs/350m_20tpp_chop1024/s2048_b256_seed1338.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   11000,
+   13000
+  ]
+ },
+ {
+  "panel": "350m_20tpp_chop1024",
+  "run": "s2048_b256_seed1339",
+  "config": "configs/350m_20tpp_chop1024/s2048_b256_seed1339.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   11000,
+   13000
+  ]
+ },
+ {
+  "panel": "350m_20tpp_chop256",
+  "run": "s2048_b256",
+  "config": "configs/350m_20tpp_chop256/s2048_b256.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   11000,
+   13000
+  ]
+ },
+ {
+  "panel": "350m_20tpp_wsd",
+  "run": "s1024_b512",
+  "config": "configs/350m_20tpp_wsd/s1024_b512.yaml",
+  "scale": "350m",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   2000,
+   4000,
+   6000,
+   8000,
+   10000,
+   12000
+  ]
+ },
+ {
+  "panel": "350m_20tpp_wsd",
+  "run": "s2048_b256",
+  "config": "configs/350m_20tpp_wsd/s2048_b256.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   2000,
+   4000,
+   6000,
+   8000,
+   10000,
+   12000
+  ]
+ },
+ {
+  "panel": "350m_20tpp_wsd",
+  "run": "s4096_b128",
+  "config": "configs/350m_20tpp_wsd/s4096_b128.yaml",
+  "scale": "350m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   2000,
+   4000,
+   6000,
+   8000,
+   10000,
+   12000
+  ]
+ },
+ {
+  "panel": "350m_20tpp_wsd",
+  "run": "s8192_b64",
+  "config": "configs/350m_20tpp_wsd/s8192_b64.yaml",
+  "scale": "350m",
+  "S_train": 8192,
+  "B_train": 64,
+  "measure_steps": [
+   2000,
+   4000,
+   6000,
+   8000,
+   10000,
+   12000
+  ]
+ },
+ {
+  "panel": "350m_40tpp",
+  "run": "s1024_b512",
+  "config": "configs/350m_40tpp/s1024_b512.yaml",
+  "scale": "350m",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   2000,
+   4000,
+   6000,
+   8000,
+   10000,
+   12000,
+   14000,
+   16000,
+   18000,
+   20000,
+   22000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp",
+  "run": "s2048_b256",
+  "config": "configs/350m_40tpp/s2048_b256.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   2000,
+   4000,
+   6000,
+   8000,
+   10000,
+   12000,
+   14000,
+   16000,
+   18000,
+   20000,
+   22000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp",
+  "run": "s4096_b128",
+  "config": "configs/350m_40tpp/s4096_b128.yaml",
+  "scale": "350m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   2000,
+   4000,
+   6000,
+   8000,
+   10000,
+   12000,
+   14000,
+   16000,
+   18000,
+   20000,
+   22000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp",
+  "run": "s8192_b64",
+  "config": "configs/350m_40tpp/s8192_b64.yaml",
+  "scale": "350m",
+  "S_train": 8192,
+  "B_train": 64,
+  "measure_steps": [
+   2000,
+   4000,
+   6000,
+   8000,
+   10000,
+   12000,
+   14000,
+   16000,
+   18000,
+   20000,
+   22000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp_gutenberg",
+  "run": "s1024_b512",
+  "config": "configs/350m_40tpp_gutenberg/s1024_b512.yaml",
+  "scale": "350m",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   4000,
+   8000,
+   12000,
+   16000,
+   20000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp_gutenberg",
+  "run": "s2048_b256",
+  "config": "configs/350m_40tpp_gutenberg/s2048_b256.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   4000,
+   8000,
+   12000,
+   16000,
+   20000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp_gutenberg",
+  "run": "s4096_b128",
+  "config": "configs/350m_40tpp_gutenberg/s4096_b128.yaml",
+  "scale": "350m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   4000,
+   8000,
+   12000,
+   16000,
+   20000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp_gutenberg",
+  "run": "s8192_b64",
+  "config": "configs/350m_40tpp_gutenberg/s8192_b64.yaml",
+  "scale": "350m",
+  "S_train": 8192,
+  "B_train": 64,
+  "measure_steps": [
+   4000,
+   8000,
+   12000,
+   16000,
+   20000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp_docmask",
+  "run": "s1024_b512",
+  "config": "configs/350m_40tpp_docmask/s1024_b512.yaml",
+  "scale": "350m",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   4000,
+   8000,
+   12000,
+   16000,
+   20000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp_docmask",
+  "run": "s2048_b256",
+  "config": "configs/350m_40tpp_docmask/s2048_b256.yaml",
+  "scale": "350m",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   4000,
+   8000,
+   12000,
+   16000,
+   20000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp_docmask",
+  "run": "s4096_b128",
+  "config": "configs/350m_40tpp_docmask/s4096_b128.yaml",
+  "scale": "350m",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   4000,
+   8000,
+   12000,
+   16000,
+   20000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "350m_40tpp_docmask",
+  "run": "s8192_b64",
+  "config": "configs/350m_40tpp_docmask/s8192_b64.yaml",
+  "scale": "350m",
+  "S_train": 8192,
+  "B_train": 64,
+  "measure_steps": [
+   4000,
+   8000,
+   12000,
+   16000,
+   20000,
+   24000,
+   26000
+  ]
+ },
+ {
+  "panel": "1b_40tpp",
+  "run": "s1024_b512",
+  "config": "configs/1b_40tpp/s1024_b512.yaml",
+  "scale": "1b",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   4000,
+   12000,
+   20000,
+   28000,
+   36000,
+   44000,
+   52000,
+   60000,
+   68000,
+   76000
+  ]
+ },
+ {
+  "panel": "1b_40tpp",
+  "run": "s2048_b256",
+  "config": "configs/1b_40tpp/s2048_b256.yaml",
+  "scale": "1b",
+  "S_train": 2048,
+  "B_train": 256,
+  "measure_steps": [
+   4000,
+   12000,
+   20000,
+   28000,
+   36000,
+   44000,
+   52000,
+   60000,
+   68000,
+   76000
+  ]
+ },
+ {
+  "panel": "1b_40tpp",
+  "run": "s4096_b128",
+  "config": "configs/1b_40tpp/s4096_b128.yaml",
+  "scale": "1b",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   4000,
+   12000,
+   20000,
+   28000,
+   36000,
+   44000,
+   52000,
+   60000,
+   68000,
+   76000
+  ]
+ },
+ {
+  "panel": "1b_40tpp",
+  "run": "s8192_b64",
+  "config": "configs/1b_40tpp/s8192_b64.yaml",
+  "scale": "1b",
+  "S_train": 8192,
+  "B_train": 64,
+  "measure_steps": [
+   4000,
+   12000,
+   20000,
+   28000,
+   36000,
+   44000,
+   52000,
+   60000,
+   68000,
+   76000
+  ]
+ },
+ {
+  "panel": "1b_40tpp",
+  "run": "s16384_b32",
+  "config": "configs/1b_40tpp/s16384_b32.yaml",
+  "scale": "1b",
+  "S_train": 16384,
+  "B_train": 32,
+  "measure_steps": [
+   4000,
+   12000,
+   20000,
+   28000,
+   36000,
+   44000,
+   52000,
+   60000,
+   68000,
+   76000
+  ]
+ },
+ {
+  "panel": "1b_40tpp_gutenberg",
+  "run": "s1024_b512",
+  "config": "configs/1b_40tpp_gutenberg/s1024_b512.yaml",
+  "scale": "1b",
+  "S_train": 1024,
+  "B_train": 512,
+  "measure_steps": [
+   4000,
+   12000,
+   20000,
+   28000,
+   36000,
+   44000,
+   52000,
+   60000,
+   68000,
+   76000
+  ]
+ },
+ {
+  "panel": "1b_40tpp_gutenberg",
+  "run": "s4096_b128",
+  "config": "configs/1b_40tpp_gutenberg/s4096_b128.yaml",
+  "scale": "1b",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   4000,
+   12000,
+   20000,
+   28000,
+   36000,
+   44000,
+   52000,
+   60000,
+   68000,
+   76000
+  ]
+ },
+ {
+  "panel": "1b_40tpp_chop1024",
+  "run": "s4096_b128",
+  "config": "configs/1b_40tpp_chop1024/s4096_b128.yaml",
+  "scale": "1b",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   4000,
+   20000,
+   40000,
+   60000,
+   76000
+  ]
+ },
+ {
+  "panel": "1b_40tpp_chop256",
+  "run": "s4096_b128",
+  "config": "configs/1b_40tpp_chop256/s4096_b128.yaml",
+  "scale": "1b",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   4000,
+   20000,
+   40000,
+   60000,
+   76000
+  ]
+ },
+ {
+  "panel": "1b_40tpp_longdoc",
+  "run": "s4096_b128",
+  "config": "configs/1b_40tpp_longdoc/s4096_b128.yaml",
+  "scale": "1b",
+  "S_train": 4096,
+  "B_train": 128,
+  "measure_steps": [
+   76000
+  ]
+ }
+]
